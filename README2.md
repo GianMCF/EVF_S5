@@ -46,7 +46,6 @@ for archivo in casos_por_institucion.csv casos_por_tipo.csv casos_por_ubigeo.csv
     -w '\nHTTP: %{http_code}\n' \
     "$DATABRICKS_HOST/api/2.0/fs/files$VOLUME/$archivo"
 done
-
 ```
 
 ## Verificar el destino
