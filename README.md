@@ -2,7 +2,7 @@
 
 ```
 S3_UPLOAD_ENABLED=true
-S3_BUCKET=vg-bigdata-medallion-gianmarco-2026
+S3_BUCKET=vg-stasys-medallion-gianmarco-2026
 AWS_REGION=us-east-1
 S3_PREFIX=vallegrande
 
