@@ -16,13 +16,13 @@ STASYS_PORT=9090
 STASYS_ADDRESS=127.0.0.1
 STASYS_SPARK_MASTER=local[2]
 
-DB_URL=jdbc:oracle:thin:@//iphere:1521/XE
-DB_USER=SYSTEM
-DB_PASSWORD=Oracle2026*
+DB_URL=jdbc:oracle:thin:@//169.58.212.179:1521/XEPDB1
+DB_USER=ASE242S5_T02
+DB_PASSWORD=Vg2KCXPCm9aCLuyQ9
 
-AWS_ACCESS_KEY_ID=yresrssersrsrsersour
-AWS_SECRET_ACCESS_KEY=sersrsrsrsr
-AWS_SESSION_TOKEN=safesefsersrser
+AWS_ACCESS_KEY_ID=
+AWS_SECRET_ACCESS_KEY=
+AWS_SESSION_TOKEN=
 ```
 ```
 mvn -B -f .\pom.xml -pl backend-api,spark/job-renipress,spark/case-monitoring-job,spark/job-eps-benefits,spark/job-production-assistential,spark/job-sis-attentions -am package
