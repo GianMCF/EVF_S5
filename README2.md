@@ -21,7 +21,7 @@ echo "Longitud del token: ${#DATABRICKS_TOKEN}"
 
 ## Probar acceso al volumen
 ```
-VOLUME="/Volumes/evf/csv/archivos"
+VOLUME="/Volumes/evf/gold/archivos"
 curl -sS -w '\nHTTP: %{http_code}\n' \
   -H "Authorization: Bearer $DATABRICKS_TOKEN" \
   "$DATABRICKS_HOST/api/2.0/fs/directories$VOLUME"
